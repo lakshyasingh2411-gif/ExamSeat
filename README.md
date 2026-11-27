@@ -18,7 +18,7 @@ Needs Node.js 22.13 or newer for the built-in SQLite mode. The database file
 |-------------|---------------------------------|
 | Admin       | admin@examseat.edu / admin123   |
 | Invigilator | inv@examseat.edu / inv123       |
-| Student     | CSE0001 / student1234             |
+| Student     | CSE0001 / student12345             |
 
 Change these before any real use (see `.env.example`).
 
